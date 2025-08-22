@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* ===== Brand Design Tokens ===== */
+:root {
+  /* ===== Primary Brand Palette (Proportion-based) ===== */
+  --color-coral: #FF5D55;        /* Accent - 10%         : (buttons, CTAs, discounts, key highlights)*/
+  --color-gray-dark: #4A4541;    /* Interio Gray - 30%   : (text, icons, subtle panels/sidebars)*/
+  --color-gray-light: #F5F0EA;   /* Light Gray - 60%     : (primary background, large areas)*/
+  --color-white: #ffffff;        /* Background Neutral */
+
+  /* Supporting Gray Shades */
+  --color-light-gray-1: #EAE1D5; /* Supporting Divider BG */
+  --color-light-gray-2: #F5F0EA; /* Product Image BG */
+  --color-gray-100: #4A4541;
+  --color-gray-50:  #A4A2A0;
+  --color-gray-20:  #DBDAD9;
+
+  /* ===== Secondary Colors (use sparingly, 1 at a time) ===== */
+  --color-gold:   #FDB329;
+  --color-green:  #57BD7B;
+  --color-violet: #C157CB;
+  --color-blue:   #0185BA;
+  --color-red:    #B80428;
+
+  /* ===== Status Colors ===== */
+  --color-success: #008000;
+  --color-error:   #B30000;
+
+  /* ===== Usage Mapping ===== */
+  --bg-primary: var(--color-gray-light);   /* dominant background (60%) */
+  --bg-sidebar: var(--color-gray-dark);    /* sidebar / panels (30%) */
+  --text-primary: var(--color-gray-dark);  /* main text */
+  --text-secondary: var(--color-gray-50);  /* subtitles / muted text */
+  --accent: var(--color-coral);             /* CTA, buttons, highlights (10%) */
+  --bg-secondary:var(--color-light-gray-1);    
+  
+  
+    /* ===== Fonts ===== */
+  --font-brand: 'Cera Godrej Interio', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+h1 {
+  font-family: var(--font-brand);
+}
+
+
+/* Add this in your global CSS (e.g., index.css) */
+.scrollbar-thin {
+  scrollbar-width: thin; /* Firefox */
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px; /* Chrome/Safari */
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #d1d5db; /* gray-300 */
+  border-radius: 6px;
+}
+
+/* Add this in your global CSS or Tailwind's @layer base */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;             /* Chrome, Safari, Opera */
+}
+
+
